@@ -16,7 +16,6 @@ Learning Roadmap
 6. Inventory Management System — Product and stock management.
 7. Employee Management System — Employee and department records.
 8. Email OTP Verification — Email integration and verification workflows.
-9. E-commerce Application — Products, shopping cart, and order management.
 10. Deployment and Portfolio — Deployment, documentation, and project improvement.
 
 Technologies
@@ -28,15 +27,13 @@ Technologies
 - Git and GitHub
 
 Goals
-
 - Strengthen backend development fundamentals.
 - Build functional web applications.
 - Practice database design and secure authentication.
-- Develop projects suitable for a professional portfolio.
 - Prepare for freelance backend development opportunities.
 
+
+
 Progress
-
 This repository will be updated as I complete each phase and improve my projects.
-
 Learning by building, testing, and improving.
