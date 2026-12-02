@@ -1,0 +1,625 @@
+A35-DAY FLASK FREELANCE SOFTWARE ENGINEERING MISSION
+
+Duration: 35 Days
+Daily Commitment: 4 Hours
+Total Practice: 140 Hours
+Goal: Become capable of independently building and delivering basic-to-intermediate freelance web applications, with one advanced portfolio project.
+
+TECHNOLOGY STACK
+
+Frontend:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Bootstrap (optional)
+- Fetch API
+- Chart.js
+
+Backend:
+
+- Python
+- Flask
+- Jinja2
+- REST API
+- SQLAlchemy
+- Flask-Login
+
+Database:
+
+- SQLite initially
+- MySQL afterward
+- SQL relationships
+- Database transactions
+
+Engineering:
+- Git and GitHub
+- MVC principles
+- Application Factory
+- Blueprints
+- Service Layer
+- Repository Pattern (when justified)
+- Testing
+- Debugging
+- Deployment
+- Documentation
+---
+
+PHASE 1: FLASK FOUNDATION AND ARCHITECTURE
+
+Days 1–5
+
+DAY 1: Flask Fundamentals
+
+Learn:
+- What is Flask?
+- How Flask works internally.
+- Client-server architecture.
+- HTTP request and response.
+- Routing.
+- GET and POST.
+- URL parameters.
+- Query parameters.
+- Request object.
+- Response object.
+- Flask development server.
+Practical:
+- Create a Flask application.
+- Create multiple routes.
+- Build Home, About and Contact pages.
+- Understand the request-response lifecycle.
+
+Architecture 1: Basic Flask
+project/
+- app.py
+- templates/
+- static/
+- requirements.txt
+Understand:
+- Why app.py exists.
+- How routes work.
+- How templates render.
+- How static files load.
+
+DAY 2: Templates and Frontend Integration
+Learn:
+
+- Jinja2.
+- Template inheritance.
+- Include.
+- Blocks.
+- Dynamic variables.
+- Loops.
+- Conditions.
+- Static CSS and JavaScript.
+- Form submission.
+
+Practical:
+Build a reusable admin dashboard layout.
+
+DAY 3: SQL and Flask CRUD
+Learn:
+- Database connection.
+- SQLite.
+- SQL fundamentals.
+- CREATE, INSERT, SELECT, UPDATE, DELETE.
+- Primary keys.
+- Foreign keys.
+- Basic SQLAlchemy.
+- Form validation.
+Practical:
+Build Employee CRUD using one database table.
+
+DAY 4: Relational Database Architecture
+Learn:
+- One-to-one relationships.
+- One-to-many relationships.
+- Many-to-many relationships.
+- SQL JOIN.
+- Database normalization.
+- SQLAlchemy relationships.
+- Database transactions.
+Practical:
+Create Employee and Department tables and connect them.
+
+DAY 5: Flask Architecture Progression
+Learn and implement:
+
+Architecture 2: Modular Flask
+
+project/
+
+- app/
+  - routes/
+  - models/
+  - templates/
+  - static/
+- config.py
+- run.py
+- requirements.txt
+
+Understand:
+
+- Separation of concerns.
+- Why routes are separated.
+- Why models are separated.
+- Configuration.
+- Environment variables.
+- Error handling.
+- Application initialization.
+
+DAY 5 CHALLENGE:
+Build a small employee application using the modular structure without copying an existing project.
+
+---
+
+
+
+
+
+
+
+
+
+
+
+PHASE 2: BASIC FREELANCE PROJECT
+
+Days 6–10
+PROJECT 1: STUDENT MANAGEMENT SYSTEM
+Level: Beginner
+Real-world problem:
+Schools and training institutes need software to manage student records.
+
+Features:
+1. Dashboard.
+2. Add students.
+3. View students.
+4. Edit students.
+5. Delete students.
+6. Search students.
+7. Filter by course.
+8. Form validation.
+9. Student details page.
+10. Basic statistics.
+Database:
+- students
+- courses
+Architecture:
+- Flask routes.
+- SQLAlchemy models.
+- Jinja2 templates.
+- Static CSS and JS.
+- Basic modular architecture.
+
+Day-wise execution:
+
+Day 6:
+
+- Requirements.
+- UI planning.
+- Database design.
+- Project initialization.
+
+Day 7:
+
+- Student registration.
+- Create operation.
+- Read operation.
+
+Day 8:
+
+- Update and delete.
+- Student details.
+
+Day 9:
+
+- Search.
+- Filters.
+- Dashboard statistics.
+- JavaScript validation.
+
+Day 10:
+
+- Testing.
+- Error handling.
+- Bug fixing.
+- README.
+- Deployment.
+
+Completion requirement:
+Independently rebuild the CRUD functionality and explain every route and database operation.
+
+---
+
+PHASE 3: INTERMEDIATE FREELANCE PROJECT
+
+Days 11–20
+
+PROJECT 2: INVENTORY AND STOCK MANAGEMENT SYSTEM
+Level: Intermediate
+Real-world problem:
+Retail shops need to track products, suppliers, stock, purchases and sales.
+Modules:
+1. Authentication.
+2. Dashboard.
+3. Product management.
+4. Category management.
+5. Supplier management.
+6. Stock management.
+7. Purchase management.
+8. Sales management.
+9. Low-stock alerts.
+10. Reports and analytics.
+Database:
+- users
+- products
+- categories
+- suppliers
+- purchases
+- purchase_items
+- sales
+- sale_items
+- stock_movements
+
+Architecture 3: Application Factory and Blueprints
+
+project/
+
+- app/
+  - init.py
+  - extensions.py
+  - config.py
+  - models/
+  - routes/
+  - services/
+  - templates/
+  - static/
+- migrations/
+- tests/
+- config.py
+- run.py
+- requirements.txt
+- .env.example
+- README.md
+
+Learn:
+- create_app().
+- Flask Blueprints.
+- Flask extensions.
+- SQLAlchemy.
+- Database migrations.
+- Service layer.
+- Reusable business logic.
+- Authentication.
+- Authorization.
+- Database transactions.
+
+Day-wise execution:
+
+Day 11:
+Requirements, use cases and ER diagram.
+
+Day 12:
+Application factory and Blueprint setup.
+
+Day 13:
+Product and category management.
+
+Day 14:
+Supplier management.
+
+Day 15:
+Purchase and stock-in.
+
+Day 16:
+Sales and stock-out.
+
+Day 17:
+Dashboard statistics and low-stock alerts.
+
+Day 18:
+Search, filtering and reports.
+
+Day 19:
+Database transactions, validation and testing.
+
+Day 20:
+Deployment, documentation and project review.
+
+Completion requirement:
+A sale must update stock correctly. Failed transactions must not leave inconsistent database records.
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PHASE 4: ADVANCED FREELANCE PROJECT
+
+Days 21–30
+
+PROJECT 3: CLINIC MANAGEMENT SYSTEM
+
+Level: Advanced portfolio project
+
+Real-world problem:
+Small clinics need a system to manage patients, doctors, appointments and billing.
+
+Modules:
+
+1. Authentication.
+2. Role-based access.
+3. Patient management.
+4. Doctor management.
+5. Appointment scheduling.
+6. Appointment status.
+7. Billing.
+8. Payments.
+9. Reports.
+10. Admin dashboard.
+
+Database:
+
+- users
+- roles
+- patients
+- doctors
+- appointments
+- invoices
+- payments
+
+Architecture 4: Layered Flask Architecture
+
+project/
+
+- app/
+  - init.py
+  - extensions.py
+  - config.py
+  - models/
+  - routes/
+  - services/
+  - repositories/
+  - schemas/
+  - utils/
+  - templates/
+  - static/
+- migrations/
+- tests/
+- instance/
+- config.py
+- run.py
+- requirements.txt
+- .env.example
+- README.md
+
+Learn:
+
+Application layer:
+
+- Application factory.
+- Blueprints.
+- Request handling.
+
+Business layer:
+
+- Service classes.
+- Business rules.
+- Appointment validation.
+- Billing calculations.
+
+Data layer:
+
+- SQLAlchemy models.
+- Repository pattern.
+- Database transactions.
+
+Security:
+
+- Password hashing.
+- Authentication.
+- Authorization.
+- CSRF protection.
+- Input validation.
+- Secure sessions.
+
+Testing:
+
+- Unit testing.
+- Integration testing.
+- Route testing.
+- Database testing.
+
+Day-wise execution:
+
+Day 21:
+Requirements, use cases and database design.
+
+Day 22:
+Layered architecture and application factory.
+
+Day 23:
+Authentication and password hashing.
+
+Day 24:
+Role-based permissions.
+
+Day 25:
+Patient management.
+
+Day 26:
+Doctor management.
+
+Day 27:
+Appointment booking and scheduling.
+
+Day 28:
+Billing and invoice generation.
+
+Day 29:
+Dashboard and reporting.
+
+Day 30:
+Integration testing and security review.
+
+---
+
+PHASE 5: REST API AND PRODUCTION ENGINEERING
+
+Days 31–35
+
+PROJECT 4: EMPLOYEE MANAGEMENT REST API
+
+Level: Intermediate-to-advanced API portfolio project
+
+Real-world problem:
+A company wants an API that can provide employee data to different frontend applications.
+
+Features:
+
+1. Employee CRUD API.
+2. Authentication.
+3. Token-based authentication.
+4. Role-based permissions.
+5. Pagination.
+6. Filtering.
+7. Search.
+8. JSON responses.
+9. Validation.
+10. API documentation.
+
+Architecture:
+
+- app/
+  - init.py
+  - models/
+  - routes/
+  - services/
+  - schemas/
+  - extensions.py
+  - config.py
+- tests/
+- migrations/
+- run.py
+- requirements.txt
+- README.md
+
+Day-wise execution:
+
+Day 31:
+REST API fundamentals, HTTP methods, status codes and JSON.
+
+Day 32:
+Employee CRUD API and SQLAlchemy integration.
+
+Day 33:
+Authentication, authorization and validation.
+
+Day 34:
+Pagination, filtering, testing and API documentation.
+
+Day 35:
+Production configuration, deployment and final assessment.
+
+Understand:
+
+- REST principles.
+- HTTP status codes.
+- Request validation.
+- API error handling.
+- JSON serialization.
+- Authentication.
+- Testing.
+- API documentation.
+
+---
+
+PARALLEL JAVASCRIPT ROADMAP
+
+Practice 30 minutes daily.
+
+Days 1–5:
+
+- DOM.
+- Events.
+- Forms.
+- Validation.
+
+Days 6–10:
+
+- Arrays.
+- Objects.
+- Functions.
+- Dynamic tables.
+
+Days 11–15:
+
+- Fetch API.
+- JSON.
+- Async/await.
+
+Days 16–20:
+
+- Flask integration.
+- API requests.
+- Error handling.
+
+Days 21–25:
+
+- Dynamic dashboards.
+- Search.
+- Filtering.
+- Chart.js.
+
+Days 26–30:
+
+- Form submissions.
+- CRUD through APIs.
+- UI state management.
+
+Days 31–35:
+
+- REST API integration.
+- Debugging.
+- Edge cases.
+- Frontend refinement.
+
+---
+
+DAILY FOUR-HOUR SCHEDULE
+
+60 minutes:
+Concept learning and architecture.
+
+120 minutes:
+Independent implementation.
+
+30 minutes:
+JavaScript practice.
+
+30 minutes:
+Testing, debugging and documentation.
+
+---
+FINAL OBJECTIVE:
+
+Build four independent portfolio projects, understand four levels of Flask architecture, and become ready to apply for small freelance projects based on demonstrated capability.
+
+IMPORTANT RULE:
+Do not copy complete project code. Understand the requirements, design the database, implement business logic, test edge cases and explain your architectural decisions independently.
