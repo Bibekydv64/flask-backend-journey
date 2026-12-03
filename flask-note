@@ -1,0 +1,178 @@
+FLASK – ONE-PAGE SUMMARY NOTES
+
+1. What is Flask?
+
+Flask is a lightweight Python web framework used to build web applications, backend systems, and REST APIs.
+
+Technology Stack:
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python + Flask
+- Database: SQLite, MySQL, PostgreSQL
+- Communication: HTTP
+
+2. Client–Server Architecture
+
+CLIENT (Browser)
+HTML + CSS + JavaScript
+        |
+        | HTTP Request
+        v
+FLASK BACKEND
+Routes → Validation → Business Logic
+        |
+        v
+DATABASE
+SQL → INSERT / SELECT / UPDATE / DELETE
+        |
+        v
+FLASK RESPONSE
+HTML / JSON / Redirect / HTTP Status
+        |
+        v
+CLIENT (Browser)
+UI Updates
+
+Execution Flow:
+
+1. User performs an action.
+2. JavaScript sends an HTTP request.
+3. Flask receives the request.
+4. Flask processes business logic.
+5. Flask communicates with the database.
+6. Flask returns a response.
+7. Browser updates the UI.
+
+3. Important Flask Functions
+
+Function| Purpose
+Flask()| Create application
+@app.route()| Define URL route
+render_template()| Return HTML
+request| Access incoming data
+redirect()| Redirect to another route
+url_for()| Generate URL
+jsonify()| Return JSON
+session| Manage user session
+flash()| Display temporary messages
+abort()| Raise HTTP errors
+
+4. HTTP Methods
+
+Method| Purpose
+GET| Read data
+POST| Create data
+PUT| Replace data
+PATCH| Partially update data
+DELETE| Delete data
+
+5. Accessing Request Data
+
+from flask import request
+
+# Form data
+name = request.form.get('name')
+
+# JSON data
+data = request.get_json()
+
+# URL parameter
+@app.route('/user/<int:user_id>')
+def user(user_id):
+    return str(user_id)
+
+# Query parameter
+search = request.args.get('search')
+
+6. Basic Flask Application
+
+from flask import Flask, render_template
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return render_template('index.html')
+
+@app.route('/about')
+def about():
+    return 'About Page'
+
+if __name__ == '__main__':
+    app.run(debug=True)
+
+7. Professional Flask Folder Architecture
+
+project/
+│
+├── app/
+│   ├── __init__.py
+│   ├── routes/
+│   │   └── main.py
+│   ├── models/
+│   ├── services/
+│   ├── templates/
+│   │   └── index.html
+│   └── static/
+│       ├── css/
+│       ├── js/
+│       └── images/
+│
+├── config.py
+├── run.py
+└── requirements.txt
+
+- routes/ → URL handling
+- models/ → Database structure
+- services/ → Business logic
+- templates/ → HTML pages
+- static/ → CSS, JS, images
+- config.py → Application configuration
+
+8. CRUD Operations
+
+Operation| SQL| HTTP
+Create| INSERT| POST
+Read| SELECT| GET
+Update| UPDATE| PUT/PATCH
+Delete| DELETE| DELETE
+
+9. Essential Flask Commands
+
+pip install flask
+pip install flask-sqlalchemy
+pip install flask-login
+pip install flask-migrate
+
+python run.py
+
+10. Advanced Flask Concepts
+
+1. Application Factory
+2. Blueprints
+3. REST API Development
+4. SQLAlchemy ORM
+5. Database Migrations
+6. Authentication & Authorization
+7. Password Hashing
+8. Input Validation
+9. Error Handling
+10. Logging
+11. Unit Testing
+12. Production Deployment
+
+11. Important Engineering Principle
+
+Keep responsibilities separate:
+
+- Routes handle HTTP requests and responses.
+- Services handle business logic.
+- Models handle database interactions and data structure.
+- Templates handle presentation.
+- JavaScript handles browser-side interactions.
+
+Remember: Flask does not automatically connect HTML to SQL. The frontend communicates with Flask through HTTP, and Flask handles database operations.
+
+Learning Sequence
+
+Flask Fundamentals → Request/Response → Routing → Forms → SQL Integration → CRUD → Project Architecture → Authentication → REST API → Testing → Deployment.
