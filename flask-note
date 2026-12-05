@@ -10,7 +10,7 @@ Technology Stack:
 - Backend: Python + Flask
 - Database: SQLite, MySQL, PostgreSQL
 - Communication: HTTP
-
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 2. Client–Server Architecture
 
 CLIENT (Browser)
@@ -42,7 +42,7 @@ Execution Flow:
 5. Flask communicates with the database.
 6. Flask returns a response.
 7. Browser updates the UI.
-
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 3. Important Flask Functions
 
 Function| Purpose
@@ -56,7 +56,7 @@ jsonify()| Return JSON
 session| Manage user session
 flash()| Display temporary messages
 abort()| Raise HTTP errors
-
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 4. HTTP Methods
 
 Method| Purpose
@@ -65,7 +65,7 @@ POST| Create data
 PUT| Replace data
 PATCH| Partially update data
 DELETE| Delete data
-
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
 5. Accessing Request Data
 
 from flask import request
@@ -83,7 +83,7 @@ def user(user_id):
 
 # Query parameter
 search = request.args.get('search')
-
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 6. Basic Flask Application
 
 from flask import Flask, render_template
@@ -100,7 +100,7 @@ def about():
 
 if __name__ == '__main__':
     app.run(debug=True)
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 7. Professional Flask Folder Architecture
 
 project/
@@ -128,7 +128,7 @@ project/
 - templates/ → HTML pages
 - static/ → CSS, JS, images
 - config.py → Application configuration
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 8. CRUD Operations
 
 Operation| SQL| HTTP
@@ -136,16 +136,16 @@ Create| INSERT| POST
 Read| SELECT| GET
 Update| UPDATE| PUT/PATCH
 Delete| DELETE| DELETE
-
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 9. Essential Flask Commands
 
 pip install flask
 pip install flask-sqlalchemy
 pip install flask-login
 pip install flask-migrate
-
 python run.py
 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 10. Advanced Flask Concepts
 
 1. Application Factory
@@ -160,7 +160,6 @@ python run.py
 10. Logging
 11. Unit Testing
 12. Production Deployment
-
 11. Important Engineering Principle
 
 Keep responsibilities separate:
