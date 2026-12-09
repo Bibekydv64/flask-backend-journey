@@ -19,3 +19,24 @@ elif fruits == "brown":
 
 else:
     print("invalid")
+
+
+
+
+
+
+fruits=("green")
+
+
+if fruits == "green":
+    print("unripe")
+
+elif fruits == "yellow":
+    print("ripe")
+
+elif fruits == "brown":
+    print("overipe")
+
+else:
+    print("invalid")
+
